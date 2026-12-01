@@ -1,0 +1,30 @@
+{
+  "policy": {
+    "title": "Library printer procurement",
+    "commit_seconds": 60,
+    "reveal_seconds": 90,
+    "review_seconds": 300,
+    "price_ceiling": 100,
+    "max_delivery_days": 20,
+    "min_qualified": 1,
+    "quality_floor_bps": 10000,
+    "price_weight_bps": 3500,
+    "delivery_weight_bps": 1500,
+    "invitees": [],
+    "criteria": [
+      {
+        "id": "duplex",
+        "rule": "The proposed printer supports duplex printing.",
+        "weight_bps": 10000,
+        "required": true
+      }
+    ]
+  },
+  "offer": {
+    "price": 45,
+    "delivery_days": 7,
+    "evidence": [
+      "The manufacturer specification states that the proposed printer supports duplex printing."
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "assess_bid": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ],
+        [
+          "bidder",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "bool",
+      "payable": false
+    },
+    "cancel_tender": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "commit_bid": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ],
+        [
+          "commitment",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "counts": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "finalize_tender": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "find_tender": {
+      "params": [
+        [
+          "buyer",
+          "string"
+        ],
+        [
+          "reference",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_bid": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ],
+        [
+          "bidder",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_tender": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "string"
+    },
+    "open_tender": {
+      "params": [
+        [
+          "reference",
+          "string"
+        ],
+        [
+          "policy_json",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": false
+    },
+    "reveal_bid": {
+      "params": [
+        [
+          "tender_id",
+          "int"
+        ],
+        [
+          "bid_json",
+          "string"
+        ],
+        [
+          "salt",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    }
+  }
+}

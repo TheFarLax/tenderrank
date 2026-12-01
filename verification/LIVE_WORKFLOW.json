@@ -1,0 +1,37 @@
+{
+  "address": "0x830e7B69579D57f2729929D721Bb66fBb986fe18",
+  "status": "PASS",
+  "transactions": [
+    {
+      "method": "open_tender",
+      "hash": "0x3d570d072f8b2e3b8b50fc2ebb7fea1917492ff72cbc72d0527d7fb6c19eb0d5",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "commit_bid",
+      "hash": "0xbd6811e8df92625dc8d0cc61dadf2aa5795eec83d164c95b2b0ea7607b7aebc9",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "reveal_bid",
+      "hash": "0xa81583f9569389f8622c77d491851e297b21d960137c2f9f91c4fc0c2ecfa267",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "assess_bid",
+      "hash": "0xd5881769f1879edbed0e83b3951df9371905d87e068a0e71f3af547fe9972f13",
+      "status": "ACCEPTED"
+    },
+    {
+      "method": "finalize_tender",
+      "hash": "0xd5b2f6978783d2164b818d5b25be16b9bebd71a081e7ab0bf3f42a121940dbf5",
+      "status": "FINALIZED"
+    }
+  ],
+  "observed": {
+    "tender_id": 0,
+    "outcome": "AWARDED",
+    "winner": "0xe2653ddd021e2aae6111b915dd285912fbcd2e73",
+    "winning_score_bps": 7900
+  }
+}
